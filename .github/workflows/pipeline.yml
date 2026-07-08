@@ -33,7 +33,7 @@ jobs:
       - name: Configurar o Node.js
         uses: actions/setup-node@v5
         with:
-          node-version: '24'
+          node-version: '22'
           cache: 'npm'
 
       - name: Instalar dependências
